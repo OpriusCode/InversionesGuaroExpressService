@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- ========================================== -->
+<!-- INICIO CONFIGURACION HEAD Y RECURSOS       -->
+<!-- ========================================== -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inversiones Guaro Express Service C.A. | Transporte de Carga Pesada y Contenedores</title>
+    
+    <!-- Favicon de la empresa -->
+    <link rel="icon" type="image/png" href="LogoFaviconGuaro.png">
+
+    <!-- Tipografía Google Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Librería de Íconos: Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Hoja de Estilos Principal -->
+    <link rel="stylesheet" href="EstilosLanding.css">
+</head>
+<!-- ========================================== -->
+<!-- FIN CONFIGURACION HEAD Y RECURSOS          -->
+<!-- ========================================== -->
+
+<body>
+
+    <!-- ========================================== -->
+    <!-- INICIO SECCION HEADER FIJO Y NAVEGACION    -->
+    <!-- ========================================== -->
+    <header class="header-fijo">
+        <div class="contenedor header-contenido">
+            
+            <!-- Inicio Logo Corporativo -->
+            <a href="#inicio" class="logo-enlace">
+                <img src="LOGO GUARO EXPRESSPNG.png" alt="Logo Guaro Express" class="logo-img">
+                <div class="logo-texto">
+                    <span class="marca-principal">GUARO EXPRESS</span>
+                    <span class="marca-sub">SERVICE C.A.</span>
+                </div>
+            </a>
+            <!-- Fin Logo Corporativo -->
+
+            <!-- Inicio Menú de Navegación Principal -->
+            <nav class="navegacion">
+                <ul class="nav-lista">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#operaciones">Operaciones</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#ventajas">Operatividad</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <!-- Fin Menú de Navegación Principal -->
+
+            <!-- Inicio Botón de Acción del Header -->
+            <div class="header-acciones">
+                <a href="#contacto" class="btn-cotizar-menu">Cotizar Carga</a>
+            </div>
+            <!-- Fin Botón de Acción del Header -->
+
+        </div>
+    </header>
+    <!-- ========================================== -->
+    <!-- FIN SECCION HEADER FIJO Y NAVEGACION       -->
+    <!-- ========================================== -->
+
+    <main>
+
+        <!-- ========================================== -->
+        <!-- INICIO SECCION HERO (PORTADA PRINCIPAL)    -->
+        <!-- ========================================== -->
+        <section id="inicio" class="hero">
+            
+            <!-- Inicio Video de Fondo (Sin sonido, en bucle y automático) -->
+            <video class="hero-video" autoplay muted loop playsinline poster="ruta-imagen-hero.jpg">
+                <source src="VideoGandolas saliendo de un puerto.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+            </video>
+            <!-- Fin Video de Fondo -->
+
+            <!-- Capa azul translúcida sobre el video -->
+            <div class="hero-overlay"></div>
+
+            <!-- Contenido principal de texto y botones -->
+            <div class="contenedor hero-contenido">
+                <span class="hero-etiqueta">Logística Terrestre Nacional</span>
+                <h1>Soluciones Integrales en Transporte de Carga Pesada y Contenedores</h1>
+                <p>Movilizamos operaciones de alto volumen en todo el territorio nacional con precisión logística, puntualidad y máxima seguridad operativa.</p>
+                <div class="hero-botones">
+                    <a href="#contacto" class="btn btn-primario">Solicitar Cotización</a>
+                    <a href="#servicios" class="btn btn-secundario">Conocer Servicios</a>
+                </div>
+            </div>
+
+        </section>
+        <!-- ========================================== -->
+        <!-- FIN SECCION HERO (PORTADA PRINCIPAL)       -->
+        <!-- ========================================== -->
+
+        <!-- ========================================== -->
+        <!-- INICIO SECCION NOSOTROS (PERFIL Y CARRUSEL)-->
+        <!-- ========================================== -->
+        <section id="nosotros" class="seccion nosotros">
+            <div class="contenedor nosotros-grid">
+                
+                <!-- Inicio Sub-sección Nosotros Imagen (Carrusel Manual de 4 Fotos) -->
+                <div class="nosotros-imagen">
+                    <div class="carrusel-nosotros">
+                        
+                        <!-- Controles lógicos ocultos para las 4 fotos -->
+                        <input type="radio" name="slider-nosotros" id="foto-1" checked>
+                        <input type="radio" name="slider-nosotros" id="foto-2">
+                        <input type="radio" name="slider-nosotros" id="foto-3">
+                        <input type="radio" name="slider-nosotros" id="foto-4">
+
+                        <!-- Pista de las 4 imágenes -->
+                        <div class="carrusel-nosotros-pista">
+                            <div class="carrusel-nosotros-slide">
+                                <img src="Logisticaaereatrenybarco.jpg" alt="Operaciones de carga pesada Guaro Express - Foto 1">
+                            </div>
+                            <div class="carrusel-nosotros-slide">
+                                <img src="transportecontenedores.jpg" alt="Flota de transporte de contenedores - Foto 2">
+                            </div>
+                            <div class="carrusel-nosotros-slide">
+                                <img src="Carga a granelmaiz.jpg" alt="Operatividad y traslado nacional - Foto 3">
+                            </div>
+                            <div class="carrusel-nosotros-slide">
+                                <img src="cargacarreteracontenedores.jpg" alt="Rutas logísticas corporativas - Foto 4">
+                            </div>
+                        </div>
+
+                        <!-- Flechas de Navegación para Foto 1 (Anterior: 4 | Siguiente: 2) -->
+                        <div class="carrusel-flechas flechas-foto-1">
+                            <label for="foto-4" class="flecha-carrusel flecha-izq" title="Foto anterior"><i class="fa-solid fa-chevron-left"></i></label>
+                            <label for="foto-2" class="flecha-carrusel flecha-der" title="Siguiente foto"><i class="fa-solid fa-chevron-right"></i></label>
+                        </div>
+
+                        <!-- Flechas de Navegación para Foto 2 (Anterior: 1 | Siguiente: 3) -->
+                        <div class="carrusel-flechas flechas-foto-2">
+                            <label for="foto-1" class="flecha-carrusel flecha-izq" title="Foto anterior"><i class="fa-solid fa-chevron-left"></i></label>
+                            <label for="foto-3" class="flecha-carrusel flecha-der" title="Siguiente foto"><i class="fa-solid fa-chevron-right"></i></label>
+                        </div>
+
+                        <!-- Flechas de Navegación para Foto 3 (Anterior: 2 | Siguiente: 4) -->
+                        <div class="carrusel-flechas flechas-foto-3">
+                            <label for="foto-2" class="flecha-carrusel flecha-izq" title="Foto anterior"><i class="fa-solid fa-chevron-left"></i></label>
+                            <label for="foto-4" class="flecha-carrusel flecha-der" title="Siguiente foto"><i class="fa-solid fa-chevron-right"></i></label>
+                        </div>
+
+                        <!-- Flechas de Navegación para Foto 4 (Anterior: 3 | Siguiente: 1) -->
+                        <div class="carrusel-flechas flechas-foto-4">
+                            <label for="foto-3" class="flecha-carrusel flecha-izq" title="Foto anterior"><i class="fa-solid fa-chevron-left"></i></label>
+                            <label for="foto-1" class="flecha-carrusel flecha-der" title="Siguiente foto"><i class="fa-solid fa-chevron-right"></i></label>
+                        </div>
+
+                        <!-- Indicadores inferiores de posición -->
+                        <div class="carrusel-indicadores">
+                            <label for="foto-1" class="indicador-punto"></label>
+                            <label for="foto-2" class="indicador-punto"></label>
+                            <label for="foto-3" class="indicador-punto"></label>
+                            <label for="foto-4" class="indicador-punto"></label>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Fin Sub-sección Nosotros Imagen (Carrusel Manual de 4 Fotos) -->
+
+                <!-- Inicio Sub-sección Nosotros Información (Alcance, Misión y Visión) -->
+                <div class="nosotros-info">
+                    <span class="subtitulo-seccion">Perfil Corporativo</span>
+                    <h2 class="titulo-seccion">Capacidad operativa diseñada para grandes exigencias</h2>
+                    <p class="descripcion-principal">
+                        En <strong>Inversiones Guaro Express Service C.A.</strong> nos especializamos en la gestión y ejecución de transporte terrestre de alto tonelaje, garantizando la continuidad operativa de las empresas que confían en nuestra infraestructura.
+                    </p>
+
+                    <div class="mision-vision-contenedor">
+                        
+                        <!-- Bloque Alcance Nacional -->
+                        <div class="bloque-mv bloque-destacado-verde">
+                            <h3><i class="fa-solid fa-map-location-dot"></i> Alcance Nacional</h3>
+                            <p>Operaciones logísticas con salida desde Barquisimeto hacia todo el territorio nacional, conectando los principales puertos, centros de acopio y zonas industriales del país.</p>
+                        </div>
+
+                        <!-- Bloque Misión -->
+                        <div class="bloque-mv">
+                            <h3><i class="fa-solid fa-bullseye"></i> Nuestra Misión</h3>
+                            <p>Brindar soluciones logísticas eficientes y seguras en el transporte de carga pesada y movilización de contenedores a nivel nacional, respaldando la cadena de suministro de nuestros aliados comerciales mediante una infraestructura confiable y altos estándares de calidad operativa.</p>
+                        </div>
+
+                        <!-- Bloque Visión -->
+                        <div class="bloque-mv">
+                            <h3><i class="fa-solid fa-eye"></i> Nuestra Visión</h3>
+                            <p>Consolidarnos como la empresa referente en logística terrestre y transporte de alto volumen en el país, destacando por nuestra excelencia operativa, innovación en procesos de traslado y solidez empresarial.</p>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Fin Sub-sección Nosotros Información (Alcance, Misión y Visión) -->
+
+            </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- FIN SECCION NOSOTROS (PERFIL Y CARRUSEL)   -->
+        <!-- ========================================== -->
+
+        <!-- ========================================== -->
+        <!-- INICIO SECCION OPERACIONES (CARRUSEL)      -->
+        <!-- ========================================== -->
+        <section id="operaciones" class="seccion operaciones">
+            <div class="contenedor">
+
+                <!-- Encabezado de Operaciones -->
+                <div class="encabezado-centrado">
+                    <span class="subtitulo-seccion">En Terreno</span>
+                    <h2 class="titulo-seccion">Operaciones Destacadas</h2>
+                    <p>Despliegue logístico real en puertos, centros industriales y rutas nacionales.</p>
+                </div>
+
+                <!-- Inicio Carrusel Corporativo (Automático + Controles Centrados) -->
+                <div class="op-carrusel">
+
+                    <!-- Radios de control: Automático por defecto + 3 slides manuales -->
+                    <input type="radio" name="op-slider" id="op-auto" checked>
+                    <input type="radio" name="op-slider" id="op-1">
+                    <input type="radio" name="op-slider" id="op-2">
+                    <input type="radio" name="op-slider" id="op-3">
+
+                    <!-- Ventana que muestra 1 slide dividido (Foto izquierda | Info derecha) -->
+                    <div class="op-ventana">
+                        <div class="op-pista">
+
+                            <!-- SLIDE 1 -->
+                            <article class="op-slide">
+                                <!-- IMAGEN 1 OPERACIONES: Coloca aquí la foto de gandolas operando en puerto -->
+                                <img src="Logisticaaereatrenybarco.jpg" alt="Operaciones portuarias Guaro Express">
+                                <div class="op-info">
+                                    <span class="op-tag">01 / 03 &bull; Gestión Portuaria</span>
+                                    <h3>Retiro Directo en Puertos y Terminales</h3>
+                                    <p>Coordinamos el retiro ágil de contenedores y carga suelta directamente desde Puerto Cabello y La Guaira hacia su destino final, operando en jornadas continuas y con permisología vigente.</p>
+                                    <a href="#contacto" class="op-link">Cotizar operación portuaria <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </article>
+
+                            <!-- SLIDE 2 -->
+                            <article class="op-slide">
+                                <!-- IMAGEN 2 OPERACIONES: Coloca aquí la foto de carga a granel o materia prima -->
+                                <img src="Carga a granelmaiz.jpg" alt="Transporte de carga a granel y materia prima">
+                                <div class="op-info">
+                                    <span class="op-tag">02 / 03 &bull; Carga Industrial</span>
+                                    <h3>Movilización de Materia Prima y Granel</h3>
+                                    <p>Respaldamos la cadena productiva agroindustrial y manufacturera trasladando grandes volúmenes con control de pesaje, precintado y entregas programadas directo a planta o silos.</p>
+                                    <a href="#contacto" class="op-link">Consultar disponibilidad <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </article>
+
+                            <!-- SLIDE 3 -->
+                            <article class="op-slide">
+                                <!-- IMAGEN 3 OPERACIONES: Coloca aquí la foto de flota en autopista o despacho nacional -->
+                                <img src="transportecontenedores.jpg" alt="Flota y rutas dedicadas nacionales">
+                                <div class="op-info">
+                                    <span class="op-tag">03 / 03 &bull; Cobertura Nacional</span>
+                                    <h3>Flota Afiliada y Rutas Corporativas</h3>
+                                    <p>Desde nuestra sede estratégica en Barquisimeto ejecutamos despachos simultáneos hacia los principales ejes industriales del país, con conductores certificados y seguimiento constante.</p>
+                                    <a href="#contacto" class="op-link">Planificar ruta nacional <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </article>
+
+                        </div>
+                    </div>
+
+                    <!-- Controles Centrados (Flechas + Puntos + Botón Auto) -->
+                    <div class="op-controles">
+                        <label for="op-3" class="op-flecha st-1" title="Anterior"><i class="fa-solid fa-arrow-left"></i></label>
+                        <label for="op-1" class="op-flecha st-2" title="Anterior"><i class="fa-solid fa-arrow-left"></i></label>
+                        <label for="op-2" class="op-flecha st-3" title="Anterior"><i class="fa-solid fa-arrow-left"></i></label>
+
+                        <div class="op-puntos">
+                            <label for="op-1" class="op-punto" title="Slide 1"></label>
+                            <label for="op-2" class="op-punto" title="Slide 2"></label>
+                            <label for="op-3" class="op-punto" title="Slide 3"></label>
+                        </div>
+
+                        <label for="op-2" class="op-flecha st-1" title="Siguiente"><i class="fa-solid fa-arrow-right"></i></label>
+                        <label for="op-3" class="op-flecha st-2" title="Siguiente"><i class="fa-solid fa-arrow-right"></i></label>
+                        <label for="op-1" class="op-flecha st-3" title="Siguiente"><i class="fa-solid fa-arrow-right"></i></label>
+
+                        <label for="op-auto" class="op-auto-btn" title="Reproducción automática"><i class="fa-solid fa-play"></i> Auto</label>
+                    </div>
+
+                </div>
+                <!-- Fin Carrusel Corporativo -->
+
+            </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- FIN SECCION OPERACIONES (CARRUSEL)         -->
+        <!-- ========================================== -->
+
+        <!-- ========================================== -->
+        <!-- INICIO SECCION SERVICIOS                   -->
+        <!-- ========================================== -->
+        <section id="servicios" class="seccion servicios fondo-gris">
+            <div class="contenedor">
+                
+                <!-- Inicio Encabezado de Servicios -->
+                <div class="encabezado-centrado">
+                    <span class="subtitulo-seccion">Nuestras Soluciones</span>
+                    <h2 class="titulo-seccion">Servicios de Transporte Especializado</h2>
+                    <p>Infraestructura adaptada para el traslado seguro y eficiente de grandes volúmenes.</p>
+                </div>
+                <!-- Fin Encabezado de Servicios -->
+
+                <!-- Inicio Cuadrícula de Tarjetas de Servicios -->
+                <div class="servicios-grid">
+                    
+                    <!-- Inicio Tarjeta de Servicio 1 -->
+                    <article class="tarjeta-servicio">
+                        <div class="servicio-img-contenedor">
+                            <img src="transportecontenedores.jpg" alt="Transporte de Contenedores">
+                        </div>
+                        <div class="servicio-cuerpo">
+                            <div class="servicio-icono"><i class="fa-solid fa-boxes-stacked"></i></div>
+                            <h3>Transporte de Contenedores</h3>
+                            <p>Movilización segura desde puertos y centros de acopio hacia plantas industriales y almacenes en todo el territorio nacional.</p>
+                        </div>
+                    </article>
+                    <!-- Fin Tarjeta de Servicio 1 -->
+
+                    <!-- Inicio Tarjeta de Servicio 2 -->
+                    <article class="tarjeta-servicio">
+                        <div class="servicio-img-contenedor">
+                            <img src="Carga a granelmaiz.jpg" alt="Transporte de Carga Pesada">
+                        </div>
+                        <div class="servicio-cuerpo">
+                            <div class="servicio-icono"><i class="fa-solid fa-truck-moving"></i></div>
+                            <h3>Carga Pesada Nacional</h3>
+                            <p>Traslado terrestre de alto tonelaje con unidades sometidas a rigurosos controles mecánicos para garantizar entregas sin contratiempos.</p>
+                        </div>
+                    </article>
+                    <!-- Fin Tarjeta de Servicio 2 -->
+
+                    <!-- Inicio Tarjeta de Servicio 3 -->
+                    <article class="tarjeta-servicio">
+                        <div class="servicio-img-contenedor">
+                            <img src="cargacarreteracontenedores.jpg" alt="Logística y Rutas Corporativas">
+                        </div>
+                        <div class="servicio-cuerpo">
+                            <div class="servicio-icono"><i class="fa-solid fa-route"></i></div>
+                            <h3>Logística y Rutas Dedicadas</h3>
+                            <p>Planificación de rutas estratégicas desde el estado Lara hacia los principales ejes industriales, portuarios y comerciales del país.</p>
+                        </div>
+                    </article>
+                    <!-- Fin Tarjeta de Servicio 3 -->
+
+                </div>
+                <!-- Fin Cuadrícula de Tarjetas de Servicios -->
+
+            </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- FIN SECCION SERVICIOS                      -->
+        <!-- ========================================== -->
+
+        <!-- ========================================== -->
+        <!-- INICIO SECCION VENTAJAS (CARRUSEL INFINITO)-->
+        <!-- ========================================== -->
+        <section id="ventajas" class="seccion ventajas">
+            <div class="contenedor">
+                
+                <!-- Ventana que muestra exactamente 4 ventajas a la vez -->
+                <div class="carrusel-ventajas-ventana">
+                    
+                    <!-- Pista animada de izquierda a derecha: cuando la 8 sale por la derecha, entra la 1 por la izquierda -->
+                    <div class="carrusel-ventajas-pista">
+                        
+                        <!-- === BLOQUE GEMELO A === -->
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">08</span>
+                            <i class="fa-solid fa-file-shield"></i>
+                            <h4>Permisología al Día</h4>
+                            <p>Documentación legal y sanitaria vigente para tránsito fluido en alcabalas y aduanas.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">07</span>
+                            <i class="fa-solid fa-id-card-clip"></i>
+                            <h4>Conductores Certificados</h4>
+                            <p>Personal con amplia experiencia en manejo defensivo y transporte de carga pesada.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">06</span>
+                            <i class="fa-solid fa-anchor"></i>
+                            <h4>Conexión Portuaria</h4>
+                            <p>Enlace directo desde Puerto Cabello y La Guaira hacia los centros industriales del país.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">05</span>
+                            <i class="fa-solid fa-weight-hanging"></i>
+                            <h4>Capacidad de Alto Tonelaje</h4>
+                            <p>Plataformas y bateas adaptadas para contenedores de 20 y 40 pies y carga a granel.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">04</span>
+                            <i class="fa-solid fa-headset"></i>
+                            <h4>Comunicación Directa</h4>
+                            <p>Estatus constante del despacho y atención personalizada durante todo el trayecto.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">03</span>
+                            <i class="fa-solid fa-clock"></i>
+                            <h4>Cumplimiento de Tiempos</h4>
+                            <p>Planificación rigurosa de salida y llegada para no detener tu cadena productiva.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">02</span>
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <h4>Seguridad Operativa</h4>
+                            <p>Protocolos estrictos de resguardo y supervisión para proteger cada despacho.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">01</span>
+                            <i class="fa-solid fa-gears"></i>
+                            <h4>Mantenimiento Preventivo</h4>
+                            <p>Flota en óptimas condiciones mecánicas para evitar retrasos en carretera.</p>
+                        </div>
+
+                        <!-- === BLOQUE GEMELO B (Loop continuo idéntico) === -->
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">08</span>
+                            <i class="fa-solid fa-file-shield"></i>
+                            <h4>Permisología al Día</h4>
+                            <p>Documentación legal y sanitaria vigente para tránsito fluido en alcabalas y aduanas.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">07</span>
+                            <i class="fa-solid fa-id-card-clip"></i>
+                            <h4>Conductores Certificados</h4>
+                            <p>Personal con amplia experiencia en manejo defensivo y transporte de carga pesada.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">06</span>
+                            <i class="fa-solid fa-anchor"></i>
+                            <h4>Conexión Portuaria</h4>
+                            <p>Enlace directo desde Puerto Cabello y La Guaira hacia los centros industriales del país.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">05</span>
+                            <i class="fa-solid fa-weight-hanging"></i>
+                            <h4>Capacidad de Alto Tonelaje</h4>
+                            <p>Plataformas y bateas adaptadas para contenedores de 20 y 40 pies y carga a granel.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">04</span>
+                            <i class="fa-solid fa-headset"></i>
+                            <h4>Comunicación Directa</h4>
+                            <p>Estatus constante del despacho y atención personalizada durante todo el trayecto.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">03</span>
+                            <i class="fa-solid fa-clock"></i>
+                            <h4>Cumplimiento de Tiempos</h4>
+                            <p>Planificación rigurosa de salida y llegada para no detener tu cadena productiva.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">02</span>
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <h4>Seguridad Operativa</h4>
+                            <p>Protocolos estrictos de resguardo y supervisión para proteger cada despacho.</p>
+                        </div>
+
+                        <div class="ventaja-item">
+                            <span class="ventaja-numero">01</span>
+                            <i class="fa-solid fa-gears"></i>
+                            <h4>Mantenimiento Preventivo</h4>
+                            <p>Flota en óptimas condiciones mecánicas para evitar retrasos en carretera.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- FIN SECCION VENTAJAS (CARRUSEL INFINITO)   -->
+        <!-- ========================================== -->
+
+        <!-- ========================================== -->
+        <!-- INICIO SECCION CONTACTO Y FORMULARIO       -->
+        <!-- ========================================== -->
+        <section id="contacto" class="seccion contacto fondo-gris">
+            <div class="contenedor contacto-grid">
+                
+                <!-- Inicio Columna de Información de Contacto -->
+                <div class="contacto-info">
+                    <span class="subtitulo-seccion">Atención Comercial</span>
+                    <h2 class="titulo-seccion">Coordina tu próximo despacho con nosotros</h2>
+                    <p>Solicita una cotización ajustada a los requerimientos de volumen, origen y destino de tu mercancía o contenedor.</p>
+
+                    <div class="datos-lista">
+                        <div class="dato-item">
+                            <div class="dato-icono"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h5>Sede Operativa</h5>
+                                <p>Urbanización Asopatry, Calle La Ruezga, Barquisimeto, Estado Lara, Venezuela.</p>
+                            </div>
+                        </div>
+
+                        <div class="dato-item">
+                            <div class="dato-icono"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h5>Teléfonos de Contacto</h5>
+                                <p>+58 (414) 000-0000 / +58 (412) 000-0000</p>
+                            </div>
+                        </div>
+
+                        <div class="dato-item">
+                            <div class="dato-icono"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h5>Correo Electrónico</h5>
+                                <p>operaciones@guaroexpress.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Fin Columna de Información de Contacto -->
+
+                <!-- Inicio Columna de Formulario de Cotización -->
+                <div class="contacto-formulario-caja">
+                    <h3>Solicitud de Cotización</h3>
+                    <form action="#" method="POST" class="formulario">
+                        <div class="campo-grupo">
+                            <label for="empresa">Nombre o Empresa</label>
+                            <input type="text" id="empresa" name="empresa" placeholder="Ej. Corporación Industrial C.A." required>
+                        </div>
+
+                        <div class="campo-doble">
+                            <div class="campo-grupo">
+                                <label for="telefono">Teléfono / WhatsApp</label>
+                                <input type="tel" id="telefono" name="telefono" placeholder="Ej. 0414-0000000" required>
+                            </div>
+                            <div class="campo-grupo">
+                                <label for="tipo-servicio">Tipo de Requerimiento</label>
+                                <select id="tipo-servicio" name="tipo-servicio" required>
+                                    <option value="" disabled selected>Seleccionar...</option>
+                                    <option value="contenedor">Traslado de Contenedor</option>
+                                    <option value="carga-pesada">Carga Pesada General</option>
+                                    <option value="logistica">Ruta Corporativa / Otro</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="detalles">Ruta (Origen - Destino) y Detalles</label>
+                            <textarea id="detalles" name="detalles" rows="4" placeholder="Indica ciudad de origen, ciudad de destino y especificaciones generales del requerimiento..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primario btn-completo">Enviar Solicitud</button>
+                    </form>
+                </div>
+                <!-- Fin Columna de Formulario de Cotización -->
+
+            </div>
+        </section>
+        <!-- ========================================== -->
+        <!-- FIN SECCION CONTACTO Y FORMULARIO          -->
+        <!-- ========================================== -->
+
+    </main>
+
+    <!-- ========================================== -->
+    <!-- INICIO SECCION BOTONES FLOTANTES           -->
+    <!-- ========================================== -->
+    <div class="redes-flotantes">
+        <a href="https://instagram.com/" target="_blank" class="btn-flotante flotante-ig" title="Visitar Instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/584125317944" target="_blank" class="btn-flotante flotante-ws" title="Escribir por WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+    <!-- ========================================== -->
+    <!-- FIN SECCION BOTONES FLOTANTES              -->
+    <!-- ========================================== -->
+
+    <!-- ========================================== -->
+    <!-- INICIO SECCION FOOTER (4 COLUMNAS + MAPA)  -->
+    <!-- ========================================== -->
+    <footer class="footer">
+        <div class="contenedor footer-grid">
+            
+            <!-- Inicio Columna 1: Identidad Corporativa -->
+            <div class="footer-col">
+                <h4 class="footer-marca">Inversiones Guaro Express Service C.A.</h4>
+                <p class="footer-rif">RIF: J-408724928</p>
+                <p class="footer-desc">Soluciones corporativas en transporte terrestre de carga pesada y movilización de contenedores a nivel nacional.</p>
+                <a href="Manual_de_Usuario_Guaro_Express.pdf" download class="btn-manual-footer">
+                <i class="fa-solid fa-file-arrow-down"></i> Descargar Manual de Usuario</a>
+            </div>
+            <!-- Fin Columna 1: Identidad Corporativa -->
+
+            <!-- Inicio Columna 2: Enlaces Rápidos -->
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul class="footer-enlaces">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#operaciones">Operaciones</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#ventajas">Operatividad</a></li>
+                    <li><a href="#contacto">Solicitar Cotización</a></li>
+                </ul>
+            </div>
+            <!-- Fin Columna 2: Enlaces Rápidos -->
+
+            <!-- Inicio Columna 3: Ubicación y Redes Sociales -->
+            <div class="footer-col">
+                <h4>Ubicación Principal</h4>
+                <p>Urb. Asopatry, Calle La Ruezga.<br>Barquisimeto, Edo. Lara, Venezuela.</p>
+                <div class="footer-redes">
+                    <a href="https://wa.me/584125317944" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://instagram.com/" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <!-- Fin Columna 3: Ubicación y Redes Sociales -->
+
+            <!-- Inicio Columna 4: Mapa Interactivo Google Maps -->
+            <div class="footer-col footer-col-mapa">
+                <h4>Mapa de Ubicación</h4>
+                <div class="mapa-contenedor">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=Urbanizacion%20Asopatry,%20Calle%20La%20Ruezga,%20Barquisimeto,%20Lara,%20Venezuela&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Ubicación Inversiones Guaro Express Service C.A.">
+                    </iframe>
+                </div>
+                <a href="https://maps.app.goo.gl/ZWv7ZDK2DiR8fywCA" target="_blank" class="btn-abrir-maps">
+                    <i class="fa-solid fa-up-right-from-square"></i> Abrir en Google Maps
+                </a>
+            </div>
+            <!-- Fin Columna 4: Mapa Interactivo Google Maps -->
+
+        </div>
+
+        <!-- Inicio Sub-Footer (Derechos y Créditos) -->
+        <div class="sub-footer">
+            <div class="contenedor sub-footer-contenido">
+                <p>&copy; 2026 Inversiones Guaro Express Service C.A. Todos los derechos reservados.</p>
+                <p class="creditos-desarrollo">Desarrollado por Equipo 5 de Proyecto</p>
+            </div>
+        </div>
+        <!-- Fin Sub-Footer (Derechos y Créditos) -->
+
+    </footer>
+    <!-- ========================================== -->
+    <!-- FIN SECCION FOOTER (4 COLUMNAS + MAPA)     -->
+    <!-- ========================================== -->
+
+</body>
+
+</html>
